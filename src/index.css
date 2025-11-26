@@ -1,0 +1,115 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+}
+
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  background-color: #111;
+  padding: 30px;
+}
+
+.card{
+  height: 400px;
+  width: 300px;
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 20px;
+  margin: 30px;
+  display: inline-block;
+}
+
+.card .top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card .top img{
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  border: 2px solid #dadada;
+}
+
+.card .top .save-btn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border: none;
+  border: 1px solid #ccc;
+  padding: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  gap: 2px;
+}
+
+.card .center{
+  margin-top: 20px;
+}
+
+.card h3{
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+.card h3 span{
+  font-size: small;
+  color: #939292;
+}
+
+.card h2{
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.card .center .side{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card .center .side h4{
+  background-color: #EEEEEE;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.card .bottom{
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+  margin-top: 140px;
+  padding-top: 20px;
+  border-top: 1px solid #dadada;
+}
+
+.card .bottom h3{
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.card .bottom p{
+  color: #939292;
+  font-size: small;
+}
+
+.card .bottom .apply-btn{
+  background-color: #111;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+}
